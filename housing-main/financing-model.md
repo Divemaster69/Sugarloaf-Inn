@@ -2,11 +2,13 @@
 
 Structure for the capital stack and a two-year monthly cash flow.
 
-> **No financing lead has been identified.** A two-year model was mentioned in
-> conversation, but the name attached to it turned out to be a mishearing of
-> "Hammond Lumber" — so as far as this file knows, nobody is currently assigned
-> to banking. If someone is, say so and this gets rewritten around them. If not,
-> this is the spec for whoever picks it up.
+**Cooper Brambel** (Main Street Capital) handles bank financing and builds the
+model. He does this across all of our entities and projects, so his Housing Main
+work sits alongside a lot of structurally similar material for other companies —
+see the scoping note in `document-register.md` before pulling anything of his.
+
+> Nothing below is filled in. This is the spec for what the model needs and
+> what it has to produce, not a record of what Cooper has built.
 
 ## Why timing matters more than totals
 
@@ -112,7 +114,6 @@ hold it there?
 
 ## Open questions
 
-- [ ] Who is handling banking and financing?
 - [ ] Which lender, and have they seen the project?
 - [ ] Will they lend to Housing Main LLC directly, or want an established
       borrower and guarantees?

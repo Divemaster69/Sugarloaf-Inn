@@ -1,8 +1,9 @@
 # Housing Main LLC — Project Working File
 
 Housing development in Sanford, Maine. Partnership with Rob. Four buildings,
-with plans and material packages from Hammond Lumber and site engineering and
-permitting from Sebago Technics.
+with plans and material packages from Hammond Lumber, site engineering and
+permitting from Sebago Technics, and financing through Cooper Brambel at Main
+Street Capital.
 
 > **Status: baseline being assembled.** No project documents have been received
 > yet. Every table in this folder is empty on purpose — nothing here contains
@@ -17,7 +18,7 @@ permitting from Sebago Technics.
 | Hammond Lumber | Building plans and drafting (4 buildings, already paid for). Material takeoffs and building packages. |
 | Sebago Technics | Civil engineering, site design, and permitting. |
 | City of Sanford | Approvals — Site Plan Review Committee and Planning Board. |
-| Financing lead | **Not yet identified.** See note below. |
+| Cooper Brambel | Bank financing and the financial model. Principal of Main Street Capital. Works across all of our entities, not just this project. |
 
 ## The documents
 
@@ -74,9 +75,6 @@ drawings, the Sebago Technics technical file, and the Hammond plans and takeoffs
 - [ ] Ownership and capital split between Joe and Rob, and what each is
       contributing.
 - [ ] Rob's operational role, separate from his ownership stake.
-- [ ] Who is handling banking and financing. A two-year model was mentioned in
-      conversation but no financing lead has been named — flagging it rather
-      than assuming one exists.
 - [ ] Site control — owned, under contract, or under option, and on what terms.
 - [ ] Where the approvals actually stand with Sanford today.
 

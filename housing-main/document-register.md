@@ -21,6 +21,41 @@ anything down myself — not from Gmail, Drive, or anywhere else. Two ways in:
 Either works. For a one-time baseline, attaching is faster; for ongoing work as
 estimates roll in, the connectors are worth setting up once.
 
+## Scoping searches — read before pulling anything
+
+Some of the people on this project work across the whole organization, so a
+search by name alone will pull in material that has nothing to do with Housing
+Main.
+
+**Cooper Brambel / Main Street Capital** handles bank financing and builds
+models for all of our companies and entities. Searching on "Cooper" or "Cooper
+Brambel" will return his work for Sugarloaf Inn, The Loaf Holdings, Upward, and
+everything else alongside this project.
+
+The real hazard isn't volume, it's substitution. His models are structurally
+similar from one entity to the next — same layout, same tabs, same line items.
+A model for a different project will look entirely plausible as this one. Wrong
+numbers in a familiar format are much harder to catch than an obviously wrong
+document.
+
+So:
+
+- **Never identify a document as Housing Main by the sender alone.** Confirm it
+  from the contents — the entity name, the Sanford site, the four buildings, or
+  the other parties on this project.
+- **Corroborate with a second signal** before a financial figure from one of his
+  files enters `budget-rollup.md` or `financing-model.md`: the LLC name, the
+  address, the unit count, or a date that lines up with this project's timeline.
+- **Watch the "Main" collision.** "Housing Main" and "Main Street Capital" share
+  a word. A keyword search on "Main" pulls both, plus anything on a Main Street
+  address. Not a reliable filter on its own.
+- **Anything ambiguous gets flagged, not assumed.** If a document can't be tied
+  to this project from its contents, it goes back to Joe as a question rather
+  than into the budget.
+
+The same care applies to any other contact who spans entities — flag them here
+as they come up.
+
 ## 1. Entity and partnership
 
 | # | Document | Source | Status | Why it matters |
@@ -98,11 +133,14 @@ One row per building. Fill in the identifiers once the plans arrive.
 
 | # | Document | Source | Status | Why it matters |
 |---|----------|--------|--------|----------------|
-| 7.1 | Lender contact and term sheet | Not yet identified | Needed | No financing lead named yet. |
-| 7.2 | Existing two-year model, if one exists | TBC | Needed | Mentioned in conversation; unclear who holds it. |
-| 7.3 | Appraisal | Lender | Needed | Usually sizes the loan. |
-| 7.4 | Financial statements for guarantors | Joe / Rob | Needed | Lender will ask early. |
-| 7.5 | Any grant, subsidy, or housing program applications | Joe | Needed | Maine has workforce and affordable housing programs; eligibility depends on what this is. |
+| 7.1 | Two-year model for Housing Main | Cooper Brambel | Needed | **Confirm it's this project's** — see scoping note above. |
+| 7.2 | Lender contact and term sheet | Cooper Brambel | Needed | Which bank, and how far along. |
+| 7.3 | Loan application package as submitted | Cooper Brambel | Needed | Shows what the bank has already been told. |
+| 7.4 | Sources and uses | Cooper Brambel | Needed | |
+| 7.5 | Correspondence with the lender | Cooper Brambel | Needed | Open conditions live in the thread. |
+| 7.6 | Appraisal | Lender | Needed | Usually sizes the loan. |
+| 7.7 | Financial statements for guarantors | Joe / Rob | Needed | Lender will ask early. |
+| 7.8 | Any grant, subsidy, or housing program applications | Joe | Needed | Maine has workforce and affordable housing programs; eligibility depends on what this is. |
 
 ## Priority order
 
@@ -114,3 +152,6 @@ If everything can't come at once, this is the order that unblocks the most:
 4. **Sebago civil set and stormwater report** (4.1, 4.2) — the site cost driver.
 5. **Geotech report** (4.3) — ledge risk. Cheap to know, expensive to discover.
 6. **Hammond plans and takeoff ranges** (5.1–5.5) — the building side.
+7. **Cooper's existing model, if one exists** (7.1) — if there's already a
+   two-year model for this project, that's the baseline to build on rather than
+   starting fresh. Verify it's Housing Main's before using any of it.
