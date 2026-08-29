@@ -42,7 +42,7 @@ question rather than into the work.
 | The Loaf Holdings | |
 | Upward Hospitality | |
 | Upward (upmgt.org) | Domain suggests a management entity; confirm the exact name |
-| Housing Main LLC | Sanford, Maine housing development. Spelling unverified — confirm against the operating agreement. |
+| Housing Main**e**? LLC | Sanford, Maine housing development. **Name unresolved — likely "Housing Maine", not "Housing Main".** See below. |
 | Ted's | Joe and Rob are partners here. Nature of the business TBC. |
 
 ## People
@@ -55,6 +55,31 @@ question rather than into the work.
 
 **Everyone above spans multiple ventures.** There is currently no contact in
 this repo whose material can be safely attributed by sender alone.
+
+### Name note — the entity
+
+Transcribed as "Housing Main" throughout this repo, but that's probably wrong.
+The project email address was described as "the Housing Maine email", and the
+project is a housing development in Maine — so **"Housing Maine" is the more
+likely name**, with "Main" an artifact of voice transcription.
+
+Not changed yet, because guessing wrong makes it worse. **Confirm against the
+operating agreement**, then the folder, entity references, and the repo's
+project index all get renamed together.
+
+This is not cosmetic: the wrong spelling means searches silently return nothing
+rather than erroring, which reads exactly like "there's nothing there."
+
+### Email addresses
+
+| Who | Address |
+|-----|---------|
+| Joe | `joe@upmgt.org` |
+| Everyone else on the project | The Housing Maine address — exact domain TBC |
+
+Documents live across both. Pulling only from Joe's mailbox will miss threads he
+wasn't on, and anything sent as a Drive or file-transfer link rather than an
+attachment. See the coverage-gap table in `housing-main/document-register.md`.
 
 ### Name note — Rob
 

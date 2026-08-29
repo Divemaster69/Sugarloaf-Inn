@@ -8,18 +8,39 @@ documents actually arrive.
 
 ## How to get documents to me
 
-I have no email or file-storage connector in this session, so I can't pull
-anything down myself — not from Gmail, Drive, or anywhere else. Two ways in:
+**I cannot read your email.** Not "not yet" — there is no mechanism in this
+session. It runs in an isolated cloud container that was given this GitHub
+repository and nothing else. No mailbox, no Drive, no file share. Knowing the
+address `joe@upmgt.org` doesn't grant access to it; that's an identifier for
+attribution, not a key.
 
-1. **Attach files directly in the conversation.** Works for PDFs, drawings,
-   spreadsheets, and scans. Simplest path for the Hammond plans and the Sebago
-   drawing sets.
+Two ways to actually get documents in:
+
+1. **Attach files directly in the conversation.** Works today, no setup. PDFs,
+   drawing sets, spreadsheets, scans. Best path for the Hammond plans and the
+   operating agreement.
 2. **Connect Gmail and Drive** at claude.ai → Settings → Connectors, then enable
-   them for the chat. Then I can search the Housing Main label and the Sebago
-   Technics correspondence directly.
+   them for the session. If the tools don't appear in a session that's already
+   running, start a fresh one and they'll load.
 
-Either works. For a one-time baseline, attaching is faster; for ongoing work as
-estimates roll in, the connectors are worth setting up once.
+### Coverage gap — worth knowing before relying on one mailbox
+
+Joe uses `joe@upmgt.org`. The others on this project use the Housing Maine
+address. That means pulling from Joe's mailbox alone will **not** reliably
+produce everything:
+
+| Gap | Why it happens |
+|-----|----------------|
+| Threads Joe wasn't on | Rob, Cooper, Hammond, and Sebago corresponding with each other directly |
+| Documents sent as links | Drive or Dropbox links in an email body are not files — reaching them needs access to the drive, not the mailbox |
+| Large drawing sets | Civil sets and plan sets are usually too big to attach, so they go via file-transfer links, which expire |
+| Anything in the shared mailbox only | Correspondence addressed to the project rather than to a person |
+| Documents that never went by email | Anything handed over, portal-hosted, or downloaded from the City |
+
+For a lender package, completeness matters — a missing condition of approval or
+a superseded drawing is exactly the kind of thing that surfaces late. If a
+shared Housing Maine mailbox exists, connecting that account gives better
+coverage of this project than Joe's mailbox does.
 
 ## Scoping searches — read before pulling anything
 
