@@ -23,38 +23,52 @@ estimates roll in, the connectors are worth setting up once.
 
 ## Scoping searches — read before pulling anything
 
-Some of the people on this project work across the whole organization, so a
-search by name alone will pull in material that has nothing to do with Housing
-Main.
+**Sort by content, not by sender, label, or file name.** See `CONTACTS.md` for
+the full rule; what it means for Housing Main specifically:
 
-**Cooper Brambel / Main Street Capital** handles bank financing and builds
-models for all of our companies and entities. Searching on "Cooper" or "Cooper
-Brambel" will return his work for Sugarloaf Inn, The Loaf Holdings, Upward, and
-everything else alongside this project.
+**Everyone central to this project also works on other things.**
 
-The real hazard isn't volume, it's substitution. His models are structurally
-similar from one entity to the next — same layout, same tabs, same line items.
-A model for a different project will look entirely plausible as this one. Wrong
-numbers in a familiar format are much harder to catch than an obviously wrong
-document.
+- **Rob** is a partner here, a partner at Ted's, and expected on further
+  projects. A thread with Rob is not a Housing Main thread.
+- **Cooper Brambel / Main Street Capital** handles financing and builds models
+  for all of our entities. His Housing Main work sits alongside structurally
+  similar material for every other company.
 
-So:
+So neither of the two people most likely to be on a Housing Main email can be
+used to identify one.
 
-- **Never identify a document as Housing Main by the sender alone.** Confirm it
-  from the contents — the entity name, the Sanford site, the four buildings, or
-  the other parties on this project.
-- **Corroborate with a second signal** before a financial figure from one of his
-  files enters `budget-rollup.md` or `financing-model.md`: the LLC name, the
-  address, the unit count, or a date that lines up with this project's timeline.
-- **Watch the "Main" collision.** "Housing Main" and "Main Street Capital" share
-  a word. A keyword search on "Main" pulls both, plus anything on a Main Street
-  address. Not a reliable filter on its own.
-- **Anything ambiguous gets flagged, not assumed.** If a document can't be tied
-  to this project from its contents, it goes back to Joe as a question rather
-  than into the budget.
+**The Housing Main label is a starting filter, not proof.** Two ways it misleads:
+material about this project sits in threads that were never labeled, and
+labeled threads drift into other business — a conversation with Rob can move
+between Housing Main and Ted's inside the same thread. The unit being sorted is
+the content, not the message.
 
-The same care applies to any other contact who spans entities — flag them here
-as they come up.
+**Substitution is the specific risk on the financing side.** Cooper's models
+look alike across entities — same layout, same line items. A model for another
+project reads as entirely plausible for this one. Wrong numbers in a familiar
+format are much harder to catch than an obviously wrong document.
+
+**What actually identifies a Housing Main document:**
+
+| Signal | Examples |
+|--------|----------|
+| Entity | Housing Main LLC |
+| Location | Sanford, Maine; the site address; the parcel or tax map ID |
+| Scale | Four buildings; the unit count once known |
+| Parties | Hammond Lumber, Sebago Technics, City of Sanford |
+| Approvals | Site Plan Review Committee, Sanford Planning Board, Article XVI |
+
+Two or more of these together is a reasonable identification. One alone is not,
+and the sender is never one of them.
+
+**Before any figure enters `budget-rollup.md` or `financing-model.md`,**
+corroborate it against a second signal from the table above. Anything that
+can't be tied to this project from its contents comes back to Joe as a question
+rather than going into the budget.
+
+**Keyword traps:** "Main" matches both Housing Main and Main Street Capital,
+plus any Main Street address. "Rob" matches Robert, Robin, and ordinary words
+containing the substring.
 
 ## 1. Entity and partnership
 

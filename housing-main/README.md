@@ -14,11 +14,15 @@ Street Capital.
 | Who | Role |
 |-----|------|
 | Joe | Owner side. Decisions, scope, budget of record. |
-| Rob | Partner in Housing Main LLC. Specific role on the project — TBC. |
+| Rob | Partner in Housing Main LLC. Also a partner at Ted's and on further projects — so his correspondence spans ventures. Specific role here — TBC. |
 | Hammond Lumber | Building plans and drafting (4 buildings, already paid for). Material takeoffs and building packages. |
 | Sebago Technics | Civil engineering, site design, and permitting. |
 | City of Sanford | Approvals — Site Plan Review Committee and Planning Board. |
 | Cooper Brambel | Bank financing and the financial model. Principal of Main Street Capital. Works across all of our entities, not just this project. |
+
+Both Rob and Cooper work across multiple ventures, so documents can't be
+attributed to this project by sender. See the scoping rule in
+`document-register.md` and `../CONTACTS.md`.
 
 ## The documents
 
