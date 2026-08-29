@@ -1,0 +1,116 @@
+# Housing Main LLC — Document Register
+
+The baseline. Everything needed to understand the project, where it comes from,
+and whether we have it yet.
+
+**Nothing below has been received.** Status is `Needed` across the board until
+documents actually arrive.
+
+## How to get documents to me
+
+I have no email or file-storage connector in this session, so I can't pull
+anything down myself — not from Gmail, Drive, or anywhere else. Two ways in:
+
+1. **Attach files directly in the conversation.** Works for PDFs, drawings,
+   spreadsheets, and scans. Simplest path for the Hammond plans and the Sebago
+   drawing sets.
+2. **Connect Gmail and Drive** at claude.ai → Settings → Connectors, then enable
+   them for the chat. Then I can search the Housing Main label and the Sebago
+   Technics correspondence directly.
+
+Either works. For a one-time baseline, attaching is faster; for ongoing work as
+estimates roll in, the connectors are worth setting up once.
+
+## 1. Entity and partnership
+
+| # | Document | Source | Status | Why it matters |
+|---|----------|--------|--------|----------------|
+| 1.1 | Housing Main LLC operating agreement | Joe | Needed | Ownership split, capital contributions, control, distributions. Sets the whole equity side. |
+| 1.2 | Certificate of formation / filing | Maine Sec. of State | Needed | Confirms exact legal name, formation date, registered agent. |
+| 1.3 | EIN assignment | Joe | Needed | Needed for banking. |
+| 1.4 | Capital contribution record to date | Joe | Needed | What each partner has already put in, including the paid design fees. |
+| 1.5 | Any partner loans or side agreements | Joe / Rob | Needed | Often the piece a lender finds late. |
+
+## 2. Site control
+
+| # | Document | Source | Status | Why it matters |
+|---|----------|--------|--------|----------------|
+| 2.1 | Deed or purchase and sale agreement | Joe | Needed | Establishes control and cost basis. |
+| 2.2 | Title report | Closing attorney | Needed | Easements and restrictions can constrain the site plan. |
+| 2.3 | Boundary and topographic survey | Sebago Technics | Needed | Base for all site design. |
+| 2.4 | Tax map / parcel ID and assessment | City of Sanford | Needed | Carrying cost and post-build reassessment. |
+
+## 3. Approvals and permitting
+
+See `approvals-sanford.md` for the status tracker.
+
+| # | Document | Source | Status | Why it matters |
+|---|----------|--------|--------|----------------|
+| 3.1 | Site plan application as submitted | Sebago Technics | Needed | What was actually proposed. |
+| 3.2 | Approved site plan set, stamped | Sebago Technics | Needed | The governing drawings. |
+| 3.3 | Planning Board decision with conditions | City of Sanford | Needed | **Conditions of approval are budget items.** Often overlooked. |
+| 3.4 | Site Plan Review Committee comments | City of Sanford | Needed | Shows what the city pushed back on. |
+| 3.5 | Subdivision approval, if applicable | City of Sanford | Needed | Depends on how the four buildings are configured. |
+| 3.6 | Zoning determination / zone and dimensional compliance | City of Sanford | Needed | Density, setbacks, height, parking. |
+| 3.7 | State permits — DEP stormwater, site location, wastewater | Sebago Technics | Needed | Confirm which apply. |
+| 3.8 | Traffic movement permit or MDOT entrance permit | Sebago Technics | Needed | If access is on a state road. |
+| 3.9 | Utility will-serve letters — water, sewer, power | Sebago Technics | Needed | Capacity is a real constraint, and connection fees are real money. |
+| 3.10 | Building permits | City of Sanford | Needed | Not yet, but track the fee basis. |
+
+## 4. Engineering and technical — Sebago Technics
+
+| # | Document | Source | Status | Why it matters |
+|---|----------|--------|--------|----------------|
+| 4.1 | Full civil drawing set, current revision | Sebago Technics | Needed | Site layout, grading, utilities, drainage. |
+| 4.2 | Stormwater management design and report | Sebago Technics | Needed | Frequently a major and underestimated cost. |
+| 4.3 | Geotechnical / soils report | Sebago Technics | Needed | Ledge and poor soils are the classic budget-breaker in Maine. |
+| 4.4 | Utility design — water, sewer, power, telecom | Sebago Technics | Needed | Off-site extensions can dominate site cost. |
+| 4.5 | Site infrastructure cost opinion, if prepared | Sebago Technics | Needed | Engineer's estimate is the starting point for site budget. |
+| 4.6 | Sebago proposal / contract and fee schedule | Sebago Technics | Needed | Soft cost line, plus what's still owed. |
+| 4.7 | Correspondence file with Sebago | Joe's email | Needed | Open technical issues live in the email thread, not the drawings. |
+
+## 5. Buildings — Hammond Lumber
+
+One row per building. Fill in the identifiers once the plans arrive.
+
+| # | Document | Source | Status | Why it matters |
+|---|----------|--------|--------|----------------|
+| 5.1 | Building A — plan set and revision | Hammond Lumber | Needed | |
+| 5.2 | Building B — plan set and revision | Hammond Lumber | Needed | |
+| 5.3 | Building C — plan set and revision | Hammond Lumber | Needed | |
+| 5.4 | Building D — plan set and revision | Hammond Lumber | Needed | |
+| 5.5 | Material takeoff / package price per building | Hammond Lumber | Needed | Currently a range, not a detailed takeoff. |
+| 5.6 | Written scope — what each package includes and excludes | Hammond Lumber | Needed | **The most important missing document.** See below. |
+| 5.7 | Design fee invoices paid to date | Joe | Needed | Establishes the refund claim. |
+| 5.8 | Design fee refund terms in writing | Hammond Lumber | Needed | Published terms refund design fees against a material purchase. |
+| 5.9 | Package price validity / expiry and escalation terms | Hammond Lumber | Needed | Lumber pricing moves. A stale quote is not a price. |
+
+## 6. Construction
+
+| # | Document | Source | Status | Why it matters |
+|---|----------|--------|--------|----------------|
+| 6.1 | General contractor — identified? | Joe / Rob | Needed | Not yet established who builds this. |
+| 6.2 | Labor and construction estimates | TBC | Needed | Nothing on labor exists yet. The largest gap in the budget. |
+| 6.3 | Subcontractor quotes — sitework, foundation, MEP | TBC | Needed | |
+| 6.4 | Construction schedule by building | TBC | Needed | Drives the draw schedule and interest carry. |
+
+## 7. Financing
+
+| # | Document | Source | Status | Why it matters |
+|---|----------|--------|--------|----------------|
+| 7.1 | Lender contact and term sheet | Not yet identified | Needed | No financing lead named yet. |
+| 7.2 | Existing two-year model, if one exists | TBC | Needed | Mentioned in conversation; unclear who holds it. |
+| 7.3 | Appraisal | Lender | Needed | Usually sizes the loan. |
+| 7.4 | Financial statements for guarantors | Joe / Rob | Needed | Lender will ask early. |
+| 7.5 | Any grant, subsidy, or housing program applications | Joe | Needed | Maine has workforce and affordable housing programs; eligibility depends on what this is. |
+
+## Priority order
+
+If everything can't come at once, this is the order that unblocks the most:
+
+1. **Operating agreement** (1.1) — nothing on the capital side can be structured without it.
+2. **Hammond package scope, in writing** (5.6) — determines what fraction of building cost is actually covered. Everything in the budget keys off this.
+3. **Planning Board decision with conditions** (3.3) — conditions of approval are unbudgeted costs until they're read.
+4. **Sebago civil set and stormwater report** (4.1, 4.2) — the site cost driver.
+5. **Geotech report** (4.3) — ledge risk. Cheap to know, expensive to discover.
+6. **Hammond plans and takeoff ranges** (5.1–5.5) — the building side.
