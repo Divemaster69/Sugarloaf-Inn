@@ -12,6 +12,26 @@ Read this first. It exists so sessions stop re-litigating settled facts.
   installed list before that and had to be found via the connector
   directory's browse view, not the default Connectors tab.
 
+### BLOCKED as of 2026-09-01: awaiting Entra admin consent
+
+Installing the connector was not enough — the tenant requires admin
+consent. **Kim Christopher** is the Microsoft 365 / Entra Global
+Administrator who must grant it. Only a Global Admin can approve Microsoft
+Graph permissions.
+
+**Two** apps need consent, not one — `M365 MCP Client for Claude` and
+`M365 MCP Server for Claude`. Approving one leaves it broken.
+
+After Entra consent, a Claude **org owner** must also enable the connector
+in Claude organization settings.
+
+Draft request to Kim: `docs/kim-admin-consent-request.md`. As of this
+commit it is **not yet sent** — Joe sends it from Outlook, since Claude has
+no mail channel until this very thing is approved.
+
+Before assuming this is still blocked, re-check: `ListConnectors` for
+`enabledInChat`, and the live tool list for `outlook_email_search`.
+
 ### Gotcha: installed != available
 
 Account-level install does NOT load the tools into a session. A session
